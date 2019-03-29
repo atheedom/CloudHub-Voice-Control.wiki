@@ -18,47 +18,47 @@ HEADER: X-ANYPNT-ORG-ID 62ed43f4-6e0e-48ae-ac6c-8652108a3596
 
 The Reponse:
 
-[
-    {
-        "apiAlertsVersion": "1.0.0",
-        "api": {
-            "id": 15644183,
-            "name": "v1"
-        },
-        "condition": {
-            "aggregate": "COUNT",
-            "operator": "GREATER_THAN",
-            "value": 1,
-            "resourceType": "api"
-        },
-        "createdAt": 1553883986902,
-        "enabled": true,
-        "environmentId": "f2ec10cc-xxxx",
-        "id": "9bf3a73f-xxxx",
-        "lastModified": 1553883986902,
-        "name": "Alert1",
-        "organizationId": "62ed43f4-xxxx",
-        "period": {
-            "repeat": 1,
-            "duration": {
-                "count": 1,
-                "weight": "MINUTES"
-            }
-        },
-        "policyId": 518445,
-        "policyTemplate": {
-            "id": "2",
-            "name": "Rate limiting"
-        },
-        "recipients": [
-            {
-                "type": "user",
-                "value": "28e8067b-xxxx",
-                "lastName": "Theedom",
-                "firstName": "Alex"
-            }
-        ],
-        "severity": "Info",
-        "type": "api-policy-violation"
-    }
-]
+> [
+>     {
+>         "apiAlertsVersion": "1.0.0",
+>         "api": {
+>             "id": 15644183,
+>             "name": "v1"
+>         },
+>         "condition": {
+>             "aggregate": "COUNT",
+>             "operator": "GREATER_THAN",
+>             "value": 1,
+>             "resourceType": "api"
+>         },
+>         "createdAt": 1553883986902,
+>         "enabled": true,
+>         "environmentId": "f2ec10cc-xxxx",
+>         "id": "9bf3a73f-xxxx",
+>         "lastModified": 1553883986902,
+>         "name": "Alert1",
+>         "organizationId": "62ed43f4-xxxx",
+>         "period": {
+>             "repeat": 1,
+>             "duration": {
+>                 "count": 1,
+>                 "weight": "MINUTES"
+>             }
+>         },
+>         "policyId": 518445,
+>         "policyTemplate": {
+>             "id": "2",
+>             "name": "Rate limiting"
+>         },
+>         "recipients": [
+>             {
+>                 "type": "user",
+>                 "value": "28e8067b-xxxx",
+>                 "lastName": "Theedom",
+>                 "firstName": "Alex"
+>             }
+>         ],
+>         "severity": "Info",
+>         "type": "api-policy-violation"
+>     }
+> ]
