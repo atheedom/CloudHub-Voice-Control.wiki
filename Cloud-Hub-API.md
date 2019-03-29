@@ -4,6 +4,11 @@ GET https://anypoint.mulesoft.com/cloudhub/api/applications/**mobile-app-eapi**/
 **Not a secured endpoint**
 **mobile-app-eapi** is the domain name of the API
 
+## Stop or start an API
+POST https://anypoint.mulesoft.com/cloudhub/api/applications/**mobile-app-eapi**/status
+{
+  "status": "stop" or "start"
+}
 
 ## List runtime manager alerts
 
@@ -101,3 +106,51 @@ https://anypoint.mulesoft.com/cloudhub/api/regions
     `}`
 `......`
 `]`
+
+Retrieve statistics for an application 
+
+GET https://anypoint.mulesoft.com/cloudhub/api/v2/applications/mobile-app-eapi/dashboardStats
+
+`{`
+    `"events": {`
+        `"1553801871000": 0,`
+        `"1553802771000": 0`
+    `},`
+    `"workerStatistics": [`
+        `{`
+            `"id": "i-0ad0fad9d89be30b2",`
+            `"statistics": {`
+                `"diskReadBytes": {`
+                    `"1553801820000": 0,`
+                    `"1553802720000": 0`
+                `},`
+                `"networkIn": {`
+                    `"1553801820000": 12893.2,`
+                    `"1553802720000": 12397.6`
+                `},`
+                `"memoryTotalUsed": {`
+                    `"1553801820000": 137166001.6,`
+                    `"1553802720000": 141485597.33333334`
+                `},`
+                `"memoryPercentageUsed": {`
+                    `"1553801820000": 27.98485205189113,`
+                    `"1553802720000": 28.86614367015839`
+                `},`
+                `"cpu": {`
+                    `"1553801820000": 1.2570652341700062,`
+                    `"1553802720000": 1.2553703189157193`
+                `},`
+                `"memoryTotalMax": 490143744,`
+                `"diskWriteBytes": {`
+                    `"1553801820000": 0,`
+                    `"1553802720000": 0`
+                `},`
+                `"networkOut": {`
+                    `"1553801820000": 20292.533333333333,`
+                    `"1553802720000": 20068.8`
+                `}`
+            `},`
+            `"ipAddress": "18.222.39.223"`
+        `}`
+    `]`
+`}`
