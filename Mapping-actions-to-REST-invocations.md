@@ -1,4 +1,4 @@
-### List all apps in the environment
+### List all apps
 https://anypoint.mulesoft.com/cloudhub/api/v2/applications/
 ### List all running apps in environment
 https://anypoint.mulesoft.com/cloudhub/api/v2/applications/
